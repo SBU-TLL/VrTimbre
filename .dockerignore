@@ -1,0 +1,43 @@
+# Keep the production image clean and free of dev/VCS/dead material.
+
+# Version control & this build's own files
+.git
+.gitignore
+.dockerignore
+Dockerfile
+
+# Local DDEV development environment (dev-only; never deployed)
+.ddev/
+
+# Local env / secrets — production uses runtime env vars, not files
+.env
+.env.*
+
+# CLI-only build helper (must not be a web endpoint)
+zip.php
+
+# Stale / unreferenced duplicate files (cleanup candidates)
+aframe-meyda-componentOLD.js
+aframe-meyda-componentOLDn.js
+indexOLD.html
+indexPAULMAYDAEX.html
+
+# Dev / build helper scripts
+gitScript
+tm.sh
+
+# Build artifacts (also gitignored)
+*.zip
+
+# Docs
+*.md
+README*
+
+# OS / editor junk (AppleDouble resource forks, Finder metadata, swap files)
+.DS_Store
+**/.DS_Store
+._*
+**/._*
+Thumbs.db
+*.swp
+*.swo
